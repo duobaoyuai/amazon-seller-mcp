@@ -8,7 +8,7 @@
 https://listingapp.duobaoyu.ai/mcp
 ```
 
-远程 MCP（Streamable HTTP），登录授权，不用装软件，不用复制密钥。[接入教程](https://duobaoyu.ai/go/github/connect?c=readme-zh) · [官网](https://duobaoyu.ai/go/github?c=readme-zh) · [全部工具](docs/tools.md)
+远程 MCP（Streamable HTTP），登录授权，不用装软件，不用复制密钥。[接入教程](https://duobaoyu.ai/go/github/connect?c=readme-zh) · [官网](https://duobaoyu.ai/go/github?c=readme-zh) · [全部工具](docs/tools.md) · [Skill 清单](docs/skills.md)
 
 已收录于 [MCP 官方 Registry](https://registry.modelcontextprotocol.io/v0/servers?search=ai.duobaoyu)（名称 `ai.duobaoyu/mcp`）和 [Glama](https://glama.ai/mcp/connectors/ai.duobaoyu/mcp)。
 
@@ -137,7 +137,7 @@ codex mcp add duobaoyu --url https://listingapp.duobaoyu.ai/mcp
 | 补货和入库 | 按 SKU 出补货计划、断货预警、FBA 和 AWD 货件全流程、多渠道配送（MCF） |
 | 关键词 | 每个产品一个关键词库，每天追踪自然排名和广告排名 |
 | 市场研究 | 关键词热度、竞品 ASIN、竞品评论、类目扫描（第三方数据，扣积分） |
-| 运营打法 | 70 多份测过的 Skill（广告周报、ACOS 突涨排查、赔付追讨等），AI 按需加载 |
+| 运营打法 | 69 份 Skill（广告周报、ACOS 突涨排查、赔付追讨等），AI 按需加载，清单见 [docs/skills.md](docs/skills.md) |
 
 ## 安全
 

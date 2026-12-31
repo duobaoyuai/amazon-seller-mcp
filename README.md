@@ -12,7 +12,7 @@ Remote MCP over Streamable HTTP with OAuth sign-in. No install, no API keys to c
 
 [![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-000000?logo=cursor)](https://cursor.com/en/install-mcp?name=duobaoyu&config=eyJ1cmwiOiJodHRwczovL2xpc3RpbmdhcHAuZHVvYmFveXUuYWkvbWNwIn0=) [![Add to VS Code](https://img.shields.io/badge/Add_to-VS_Code-007ACC?logo=visualstudiocode)](https://vscode.dev/redirect/mcp/install?name=duobaoyu&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Flistingapp.duobaoyu.ai%2Fmcp%22%7D)
 
-[Setup guide](https://duobaoyu.ai/go/github/en/connect?c=readme-en) · [Website](https://duobaoyu.ai/go/github/en?c=readme-en) · [All tools](docs/tools.md)
+[Setup guide](https://duobaoyu.ai/go/github/en/connect?c=readme-en) · [Website](https://duobaoyu.ai/go/github/en?c=readme-en) · [All tools](docs/tools.md) · [Skills](docs/skills.md)
 
 Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=ai.duobaoyu) as `ai.duobaoyu/mcp` and on [Glama](https://glama.ai/mcp/connectors/ai.duobaoyu/mcp).
 
@@ -159,7 +159,7 @@ Connecting the assistant is step one. To work with real data, authorize your Sel
 | Restock and inbound | Restock plans per SKU, stock-out alerts, FBA and AWD inbound shipments end to end, Multi-Channel Fulfillment orders |
 | Keywords | Keyword libraries per product with daily organic and sponsored rank |
 | Market research | Keyword demand, competitor ASINs, reviews and category scans from third-party data sources (uses credits) |
-| Playbooks | 70+ tested operating procedures (weekly ads review, ACOS spike triage, reimbursement recovery and more) that the assistant loads on demand |
+| Playbooks | 69 skills (weekly ads review, ACOS spike triage, reimbursement recovery and more) that the assistant loads on demand. Full list: [docs/skills.md](docs/skills.md) |
 
 ## Safety
 
