@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "duobaoyu": {
+      "type": "http",
+      "url": "https://listingapp.duobaoyu.ai/mcp"
+    }
+  }
+}
